@@ -1,15 +1,15 @@
-# web-development-practice
-My HTML, CSS, and Frontend Development learning journey with practice exercises and projects.
-# Web Development Practice
+## Web Development Practice
 
-This repository contains my HTML and CSS learning journey.
+A repository documenting my web development learning journey through HTML, CSS, responsive design, practice exercises, and real-world projects.
 
-Topics Covered:
-- HTML Fundamentals
-- CSS Fundamentals
-- Responsive Design
-- Mini Practice Tasks
-- Real Projects
+## Topics Covered
 
-Goal:
-Become internship-ready in Frontend Development.
+-HTML Fundamentals
+-CSS Fundamentals
+-Responsive Web Design
+-Practice Exercises
+-Frontend Projects
+
+## Goal
+
+To strengthen my web development skills through continuous learning, practice, and project building.
