@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rowspan Example</title>
+</head>
+<body>
+
+    <h1>Student Department Details</h1>
+
+    <p>
+        This example demonstrates the use of the rowspan attribute in HTML tables.
+    </p>
+
+    <hr>
+
+    <table border="1" cellpadding="10" width="800">
+
+        <tr>
+            <th>Department</th>
+            <th>Roll No</th>
+            <th>Student Name</th>
+            <th>Course</th>
+        </tr>
+
+        <tr>
+            <td rowspan="3">BCA</td>
+            <td>101</td>
+            <td>Aria</td>
+            <td>Web Development</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Rahul</td>
+            <td>C Programming</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Anjali</td>
+            <td>Computer Fundamentals</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2">BBA</td>
+            <td>201</td>
+            <td>Amit</td>
+            <td>Marketing</td>
+        </tr>
+
+        <tr>
+            <td>202</td>
+            <td>Priya</td>
+            <td>Finance</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <h2>About Rowspan</h2>
+
+    <ul>
+        <li>Rowspan merges two or more rows into a single cell.</li>
+        <li>It helps avoid repeating the same information.</li>
+        <li>In this table, the department name is displayed only once for multiple students.</li>
+    </ul>
+
+</body>
+</html>

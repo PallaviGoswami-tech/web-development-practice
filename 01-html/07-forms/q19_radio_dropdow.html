@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio Button and Dropdown List</title>
+</head>
+<body>
+
+    <h1>Student Course Selection Form</h1>
+
+    <p>
+        This form demonstrates the use of <strong>radio buttons</strong> and <strong>dropdown lists</strong>
+        in HTML.
+    </p>
+
+    <hr>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Student Details</legend>
+
+            <h2>Select Your Gender</h2>
+
+            <input type="radio" id="male" name="gender">
+            <label for="male">Male</label><br><br>
+
+            <input type="radio" id="female" name="gender">
+            <label for="female">Female</label><br><br>
+
+            <input type="radio" id="other" name="gender">
+            <label for="other">Other</label>
+
+            <hr>
+
+            <h2>Select Your Course</h2>
+
+            <select name="course">
+                <option>-- Select Course --</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </fieldset>
+
+    </form>
+
+    <hr>
+
+    <h2>Available Courses</h2>
+
+    <ul>
+        <li>BCA - Bachelor of Computer Applications</li>
+        <li>BBA - Bachelor of Business Administration</li>
+        <li>B.Com - Bachelor of Commerce</li>
+        <li>MCA - Master of Computer Applications</li>
+        <li>MBA - Master of Business Administration</li>
+    </ul>
+
+</body>
+</html>
